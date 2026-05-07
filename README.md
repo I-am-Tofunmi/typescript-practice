@@ -1,6 +1,6 @@
 # TypeScript Practice
 
-Learning TypeScript fundamentals — types, interfaces, classes, generics and more.
+Learning TypeScript fundamentals: types, interfaces, classes, generics and more.
 
 ## Topics Covered
 - Basic Types (number, string, boolean, any)
